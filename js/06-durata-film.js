@@ -45,8 +45,6 @@ console.log(FormattaDurata(50))
 
 
 
-
-
 const DurataFilm = 70
 
 
