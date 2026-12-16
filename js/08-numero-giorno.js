@@ -3,10 +3,10 @@
 
 /*
   LE QUATTRO DOMANDE (una risposta per ogni funzione)
-  Come si chiama?
-  Di quali dati ha bisogno?
-  Deve restituire qualcosa?
-  Di che tipo?
+  Come si chiama?                                       "trovaNumeroGiorno"
+  Di quali dati ha bisogno?                             "Devo ricevere una stringa" es: "lunedi", "martedi"
+  Deve restituire qualcosa?                             "il numero della settimana es Lunedi:1" ecc
+  Di che tipo?                                          "numerico"
 
   STEPS
   1 -
@@ -18,4 +18,39 @@
 
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
+
+
+const GiorniSettimana = ["lunedi", "martedi", "mercoledi", "giovedi", "venerdi", "sabato", "domenica"]
+
+
+
+function trovaNumeroGiorno(Giorno) {
+  for (let i = 0; i < GiorniSettimana.length; i++) {
+    if (GiorniSettimana[i] === Giorno) {
+      return i + 1
+    }
+  }
+  return 0
+}
+
+console.log(trovaNumeroGiorno("lunedi"))
+
+
+
+
+
+/*
+function TrovaNumeroGiorno(Giorno) {
+  const Indice = GiorniSettimana.indexOf(Giorno)
+  if (Indice === -1) {
+    return 0
+  }
+  return Indice + 1
+}
+
+console.log(TrovaNumeroGiorno("mercoledi"))
+
+*/
+
+
 
