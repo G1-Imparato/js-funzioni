@@ -33,11 +33,11 @@ function trovaFasciaEta(Eta) {
     else if (Eta < 36) {            //18-35
       return "Giovane Adulto"
     }
-    else if (Eta <= 60) {
+    else if (Eta <= 60) {        //36-60
       return "Adulto"
     }
     else {
-      return "Senior"
+      return "Senior"           //60+
     }
   }
 }
