@@ -29,5 +29,5 @@ function contaGiorniDelMese(Mese) {
 }
 
 const Mese = 12
-console.log(contaGiorniDelMese(Mese))
+console.log(contaGiorniDelMese(12))
 
